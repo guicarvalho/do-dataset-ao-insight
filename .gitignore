@@ -1,0 +1,19 @@
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Ambientes e arquivos gerados pelo Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Materiais locais
+*.html
+!/slides.html
+validar_live.py
